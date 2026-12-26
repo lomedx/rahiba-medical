@@ -1,0 +1,8 @@
+# مخلفات النظام والمحررات
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.idea/
+.vscode/
